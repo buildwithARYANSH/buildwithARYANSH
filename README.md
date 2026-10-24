@@ -1,7 +1,7 @@
 # Aryansh Agarwal
 
-* 🎓 First-Year B.Tech CSE @ JIIT Noida
-* 💻 C++ & DSA Enthusiast
+* 🎓 Second-Year B.Tech CSE @ JIIT Noida
+* 💻 C++ & DSA Enthusiast ( Knows agentic ai properly )
 * 🚀 Building Real-World Projects
 * 🌱 Currently Learning Data Structures
 * ⚡ Exploring Problem Solving
