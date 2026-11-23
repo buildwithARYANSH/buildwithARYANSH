@@ -3,7 +3,7 @@
 * 🎓 Second-Year B.Tech CSE @ JIIT Noida
 * 💻 C++ & DSA Enthusiast ( Knows agentic ai properly )
 * 🚀 Building Real-World Projects
-* 🌱 Currently Learning Data Structures
+* 🌱 Currently Learning Data Structures, Computer Networking, System Architecture
 * ⚡ Exploring Problem Solving
 
 ---
